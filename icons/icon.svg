@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Clock circle -->
+  <circle cx="256" cy="248" r="148" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="22"/>
+  <!-- Hour hand (~10 o'clock) -->
+  <line x1="256" y1="248" x2="256" y2="130" stroke="rgba(255,255,255,0.92)" stroke-width="20" stroke-linecap="round"/>
+  <!-- Minute hand (~2 o'clock) -->
+  <line x1="256" y1="248" x2="330" y2="292" stroke="rgba(255,255,255,0.92)" stroke-width="16" stroke-linecap="round"/>
+  <!-- Centre dot -->
+  <circle cx="256" cy="248" r="13" fill="rgba(255,255,255,0.92)"/>
+  <!-- Plus badge (bottom-right) -->
+  <circle cx="380" cy="390" r="68" fill="#22c55e"/>
+  <line x1="380" y1="355" x2="380" y2="425" stroke="white" stroke-width="18" stroke-linecap="round"/>
+  <line x1="345" y1="390" x2="415" y2="390" stroke="white" stroke-width="18" stroke-linecap="round"/>
+</svg>

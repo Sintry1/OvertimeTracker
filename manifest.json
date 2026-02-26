@@ -1,0 +1,41 @@
+{
+  "name": "OvertimeTracker",
+  "short_name": "OvertimeTracker",
+  "description": "Track your overtime hours — add or use them as needed",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "en-GB",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Hours",
+      "short_name": "Add",
+      "url": "./?action=add",
+      "description": "Log overtime hours worked"
+    },
+    {
+      "name": "Use Hours",
+      "short_name": "Use",
+      "url": "./?action=use",
+      "description": "Record time taken in lieu"
+    }
+  ]
+}
